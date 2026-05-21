@@ -1,0 +1,188 @@
+/* RESET BÁSICO */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f1e8;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+header{
+    background: linear-gradient(to right, #102542, #1d3557);
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 5px solid #d4af37;
+}
+
+header h1{
+    font-size: 3rem;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p{
+    font-size: 1.1rem;
+    color: #d4af37;
+}
+
+/* MENU */
+nav{
+    margin-top: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #d4af37;
+}
+
+/* MAIN */
+main{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 0;
+}
+
+/* SEÇÕES */
+section{
+    background-color: white;
+    margin-bottom: 40px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    border-left: 6px solid #d4af37;
+}
+
+/* TITULOS */
+h2{
+    color: #102542;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+h3{
+    color: #8b1e3f;
+    margin-bottom: 10px;
+}
+
+/* PARÁGRAFOS */
+p{
+    margin-bottom: 15px;
+}
+
+/* ARTIGOS */
+article{
+    margin-top: 20px;
+}
+
+/* IMAGENS */
+figure{
+    margin-top: 20px;
+    text-align: center;
+}
+
+figure img{
+    width: 100%;
+    border-radius: 10px;
+    border: 3px solid #d4af37;
+}
+
+figcaption{
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* DETAILS */
+details{
+    margin-top: 20px;
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+summary{
+    font-weight: bold;
+    color: #102542;
+}
+
+/* BLOCKQUOTE */
+blockquote{
+    margin-top: 15px;
+    padding: 20px;
+    background-color: #f8f8f8;
+    border-left: 5px solid #d4af37;
+    font-style: italic;
+    color: #444;
+}
+
+/* ASIDE */
+aside{
+    background-color: #102542;
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 40px;
+}
+
+aside h3{
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+/* RODAPÉ */
+footer{
+    background-color: #1b1b1b;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 40px;
+    border-top: 5px solid #d4af37;
+}
+
+footer h3{
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* LINHAS */
+hr{
+    border: none;
+    height: 2px;
+    background-color: #d4af37;
+    margin: 30px 0;
+}
+
+/* RESPONSIVIDADE */
+@media(max-width: 768px){
+
+    header h1{
+        font-size: 2rem;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    section{
+        padding: 20px;
+    }
+
+}
